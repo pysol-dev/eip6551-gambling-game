@@ -10,7 +10,7 @@
   "private": true,
   "devDependencies": {
     "@types/morgan": "^1.9.4",
-    "nx": "15.8.7",
+    "nx": "22.6.1",
     "prettier": "^2.6.2",
     "typescript": "^5.0.2"
   },
@@ -18,7 +18,7 @@
     "packages/*"
   ],
   "dependencies": {
-    "morgan": "^1.10.0",
+    "morgan": "^1.10.1",
     "winston": "^3.8.2"
   }
 }
